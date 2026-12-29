@@ -1,4 +1,4 @@
-// src/pages/TailwindStyle/BrowserCoursePage.tailwind.jsx
+/* src/pages/TailwindStyle/BrowserCoursePage.tailwind.jsx */
 import React, { useEffect, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { 
