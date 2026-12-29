@@ -165,7 +165,7 @@ async function migrateOldCourses() {
       console.log("⚠️ No creator user found in database. Creating a default creator...");
       
       // Create a default creator if none exists
-      const bcrypt = require('bcrypt');
+      const bcrypt = require('bcryptjs');
       const defaultCreator = new User({
         name: "Default Creator",
         email: "creator@englishapp.com",
