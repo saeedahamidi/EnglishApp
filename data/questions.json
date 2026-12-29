@@ -1,0 +1,26 @@
+
+
+{
+  "questions": [
+    {
+      "question": "What best describes your current situation?",
+      "options": ["I'm a student", "I'm working professionally", "I'm preparing for exams", "I'm learning for travel or fun"]
+     
+    },
+    {
+      "question": "What is your current English level?",
+      "options": ["Beginner", "Intermediate", "Advanced", "Not sure"]
+    
+    },
+    {
+      "question": "Why do you want to learn English?",
+      "options": ["For school or university", "For career advancement", "For travel or relocation", "Just for fun"]
+    
+    },
+    {
+      "question": "What kind of content do you prefer?",
+      "options": ["Short videos", "Interactive quizzes", "Reading and writing exercises", "Speaking practice"]
+    }
+   
+  ]
+}

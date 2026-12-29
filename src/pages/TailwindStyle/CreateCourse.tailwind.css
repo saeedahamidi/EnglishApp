@@ -1,0 +1,349 @@
+/* CreateCourse.tailwind.css */
+
+/* Main container styles */
+.create-course-container {
+  @apply min-h-screen bg-black text-gold py-8 px-4;
+}
+
+.create-course-inner-container {
+  @apply max-w-6xl mx-auto;
+}
+
+/* Header styles */
+.create-course-header {
+  @apply text-center mb-8;
+}
+
+.create-course-title {
+  @apply text-4xl font-bold text-gold mb-4;
+}
+
+.create-course-stats-grid {
+  @apply grid grid-cols-1 md:grid-cols-3 gap-4 mb-6;
+}
+
+.create-course-stat-card {
+  @apply bg-zinc-900 rounded-xl p-4 border border-gold;
+}
+
+.create-course-stat-number {
+  @apply text-2xl font-bold text-gold;
+}
+
+.create-course-stat-label {
+  @apply text-gray-400;
+}
+
+/* Grid layout */
+.create-course-grid {
+  @apply grid grid-cols-1 lg:grid-cols-2 gap-8;
+}
+
+/* Form container */
+.create-course-form-container {
+  @apply bg-zinc-900 rounded-2xl p-6 shadow-2xl border border-gold;
+}
+
+.create-course-form-title {
+  @apply text-2xl font-bold text-gold mb-6;
+}
+
+/* Form styles */
+.create-course-form {
+  @apply space-y-6;
+}
+
+.create-course-form-group {
+  @apply mb-4;
+}
+
+.create-course-label {
+  @apply block text-lg font-semibold text-gold mb-3;
+}
+
+.create-course-label-sm {
+  @apply block text-sm font-semibold text-gold mb-2;
+}
+
+.create-course-input {
+  @apply w-full px-4 py-3 rounded-lg bg-black border-2 border-gold focus:border-yellow-500 focus:ring-2 focus:ring-yellow-500 text-white placeholder-gray-500 transition duration-200;
+}
+
+.create-course-input-sm {
+  @apply w-full px-3 py-2 rounded-lg bg-black border-2 border-gold focus:border-yellow-500 text-white placeholder-gray-500;
+}
+
+.create-course-textarea {
+  @apply w-full px-4 py-3 rounded-lg bg-black border-2 border-gold focus:border-yellow-500 focus:ring-2 focus:ring-yellow-500 text-white placeholder-gray-500 transition duration-200;
+}
+
+.create-course-form-grid {
+  @apply grid grid-cols-1 md:grid-cols-3 gap-4;
+}
+
+/* File upload styles */
+.create-course-file-upload-area {
+  @apply border-2 border-dashed border-gold rounded-lg p-6 text-center transition duration-200 hover:border-yellow-500;
+}
+
+.create-course-file-upload-input {
+  @apply hidden;
+}
+
+.create-course-file-upload-label {
+  @apply cursor-pointer block;
+}
+
+.create-course-file-upload-icon {
+  @apply text-gold mb-2;
+}
+
+.create-course-file-upload-text {
+  @apply text-gold font-semibold;
+}
+
+.create-course-file-upload-subtext {
+  @apply text-gray-400 text-sm mt-1;
+}
+
+/* File preview styles */
+.create-course-file-previews {
+  @apply mt-4 space-y-4;
+}
+
+.create-course-preview-section {
+  @apply mb-4;
+}
+
+.create-course-preview-title {
+  @apply text-gold font-semibold mb-2;
+}
+
+.create-course-image-previews-grid {
+  @apply grid grid-cols-2 md:grid-cols-4 gap-3;
+}
+
+/* .create-course-image-preview-container {
+  @apply relative group;
+} */
+
+.create-course-image-preview {
+  @apply w-full h-24 object-cover rounded-lg border border-gold;
+}
+
+.create-course-remove-image-btn {
+  @apply absolute -top-2 -right-2 bg-red-500 text-white rounded-full w-6 h-6 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity;
+}
+
+.create-course-video-previews-grid {
+  @apply grid grid-cols-1 gap-3;
+}
+
+/* .create-course-video-preview-container {
+  @apply relative group bg-zinc-800 rounded-lg p-3;
+} */
+
+.create-course-video-preview {
+  @apply w-full rounded-lg;
+}
+
+.create-course-video-info {
+  @apply flex justify-between items-center mt-2;
+}
+
+.create-course-video-name {
+  @apply text-white text-sm truncate;
+}
+
+.create-course-remove-video-btn {
+  @apply text-red-500 hover:text-red-400;
+}
+
+.create-course-document-previews {
+  @apply space-y-2;
+}
+
+.create-course-document-preview {
+  @apply flex items-center justify-between bg-zinc-800 rounded-lg p-3;
+}
+
+.create-course-document-info {
+  @apply flex items-center space-x-3;
+}
+
+.create-course-document-icon {
+  @apply text-2xl;
+}
+
+.create-course-document-details {
+  @apply flex flex-col;
+}
+
+.create-course-document-name {
+  @apply text-white font-medium;
+}
+
+.create-course-document-size {
+  @apply text-gray-400 text-sm;
+}
+
+.create-course-remove-document-btn {
+  @apply text-red-500 hover:text-red-400;
+}
+
+/* Button styles */
+.create-course-submit-btn {
+  @apply w-full bg-gold hover:bg-yellow-500 disabled:bg-yellow-800 text-black font-bold py-4 rounded-lg transition duration-200 shadow-lg hover:shadow-yellow-500/40 disabled:cursor-not-allowed flex items-center justify-center space-x-2;
+}
+
+.create-course-spinner {
+  @apply animate-spin rounded-full h-5 w-5 border-b-2 border-black;
+}
+
+/* Message styles */
+.create-course-message {
+  @apply mt-4 p-4 rounded-lg text-center font-semibold;
+}
+
+.create-course-message-success {
+  @apply bg-green-900/30 text-green-400 border border-green-600;
+}
+
+.create-course-message-error {
+  @apply bg-red-900/30 text-red-400 border border-red-600;
+}
+
+/* Courses list styles */
+.create-course-courses-container {
+  @apply bg-zinc-900 rounded-2xl p-6 shadow-2xl border border-gold;
+}
+
+.create-course-courses-title {
+  @apply text-2xl font-bold text-gold mb-6;
+}
+
+.create-course-courses-list {
+  @apply space-y-4 max-h-[600px] overflow-y-auto;
+}
+
+.create-course-course-card {
+  @apply bg-zinc-800 rounded-xl p-4 border border-gold hover:border-yellow-500 transition duration-200;
+}
+
+.create-course-course-header {
+  @apply flex justify-between items-start mb-3;
+}
+
+.create-course-course-title {
+  @apply text-lg font-semibold text-white truncate;
+}
+
+.create-course-enrollment-badge {
+  @apply bg-gold text-black text-xs px-2 py-1 rounded-full font-bold;
+}
+
+.create-course-course-description {
+  @apply text-gray-300 text-sm mb-3 line-clamp-2;
+}
+
+.create-course-tags-container {
+  @apply flex flex-wrap gap-2 mb-3;
+}
+
+.create-course-tag {
+  @apply text-xs px-2 py-1 rounded;
+}
+
+.create-course-tag-level {
+  @apply bg-blue-900/50 text-blue-300;
+}
+
+.create-course-tag-target {
+  @apply bg-green-900/50 text-green-300;
+}
+
+.create-course-tag-content-type {
+  @apply bg-purple-900/50 text-purple-300;
+}
+
+.create-course-media-previews {
+  @apply space-y-2 mb-3;
+}
+
+.create-course-video-preview-small {
+  @apply bg-black rounded-lg overflow-hidden;
+}
+
+.create-course-video-small {
+  @apply w-full max-h-32 object-cover;
+}
+
+.create-course-image-preview-small {
+  @apply w-16 h-16 object-cover rounded-lg border border-gold inline-block mr-2;
+}
+
+.create-course-course-footer {
+  @apply flex justify-between items-center pt-3 border-t border-gray-700;
+}
+
+.create-course-course-date {
+  @apply text-xs text-gray-400;
+}
+
+.create-course-course-actions {
+  @apply flex space-x-2;
+}
+
+.create-course-edit-btn {
+  @apply px-3 py-1 bg-yellow-600 hover:bg-yellow-700 text-white text-xs rounded transition duration-200;
+}
+
+.create-course-delete-btn {
+  @apply px-3 py-1 bg-red-600 hover:bg-red-700 text-white text-xs rounded transition duration-200;
+}
+
+/* Loading states */
+.create-course-loading-container {
+  @apply text-center py-8;
+}
+
+.create-course-loading-spinner {
+  @apply animate-spin rounded-full h-8 w-8 border-b-2 border-gold mx-auto mb-4;
+}
+
+.create-course-loading-text {
+  @apply text-gray-400;
+}
+
+.create-course-empty-state {
+  @apply text-center py-8 text-gray-400;
+}
+
+.create-course-empty-icon {
+  @apply text-4xl mb-4;
+}
+
+/* Helper text */
+.create-course-helper-text {
+  @apply text-sm text-gray-400 mt-2;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .create-course-form-grid {
+    @apply grid-cols-1;
+  }
+  
+  .create-course-image-previews-grid {
+    @apply grid-cols-2;
+  }
+  
+  .create-course-course-actions {
+    @apply flex-col space-y-2;
+  }
+  
+  .create-course-edit-btn,
+  .create-course-delete-btn {
+    @apply w-full;
+  }
+}

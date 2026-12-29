@@ -1,0 +1,295 @@
+/* LoginForm.tailwind.css */
+/* This file contains all TailwindCSS styles for the LoginForm component */
+
+/* Tailwind Directives */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Utilities Layer - Extended Tailwind Utilities */
+@layer utilities {
+  /* Text gradient utility for heading */
+  .bg-clip-text {
+    -webkit-background-clip: text;
+    background-clip: text;
+  }
+
+  /* Custom animation delays for loading states */
+  .animation-delay-100 {
+    animation-delay: 100ms;
+  }
+
+  .animation-delay-200 {
+    animation-delay: 200ms;
+  }
+
+  .animation-delay-300 {
+    animation-delay: 300ms;
+  }
+
+  /* Letter spacing for reset code input field */
+  .tracking-widest {
+    letter-spacing: 0.2em;
+  }
+
+  /* Custom shadow utilities */
+  .shadow-soft {
+    box-shadow:
+      0 10px 25px -5px rgba(0, 0, 0, 0.05),
+      0 8px 10px -6px rgba(0, 0, 0, 0.02);
+  }
+
+  .shadow-card {
+    box-shadow:
+      0 20px 25px -5px rgba(0, 0, 0, 0.08),
+      0 10px 10px -5px rgba(0, 0, 0, 0.01);
+  }
+
+  /* Custom backdrop blur */
+  .backdrop-blur-sm {
+    backdrop-filter: blur(4px);
+  }
+}
+
+/* Components Layer - Reusable Component Classes */
+@layer components {
+  /* Container styles */
+  .login-container {
+    @apply min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50 flex items-center justify-center p-4;
+  }
+
+  .login-card {
+    @apply w-full max-w-md;
+  }
+
+  /* Header styles */
+  .login-header {
+    @apply text-center mb-8;
+  }
+
+  .login-title {
+    @apply text-4xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent mb-4;
+  }
+
+  .login-subtitle {
+    @apply text-purple-600 font-semibold;
+  }
+
+  /* Form container */
+  .form-container {
+    @apply bg-white rounded-2xl shadow-card p-8;
+  }
+
+  /* Form elements */
+  .form-group {
+    @apply space-y-6;
+  }
+
+  /* Label styles */
+  .form-label {
+    @apply block text-sm font-medium text-gray-700 mb-2;
+  }
+
+  .form-label-with-icon {
+    @apply flex items-center gap-2;
+  }
+
+  /* Input field styles */
+  .input-field {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition duration-200;
+  }
+
+  .input-field-disabled {
+    @apply bg-gray-50 cursor-not-allowed;
+  }
+
+  .input-code-field {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition duration-200 text-center tracking-widest font-mono text-xl;
+  }
+
+  /* Password field with toggle */
+  .password-wrapper {
+    @apply relative;
+  }
+
+  .password-toggle {
+    @apply absolute right-3 top-1/2 transform -translate-y-1/2 text-gray-400 hover:text-gray-600 transition duration-200;
+  }
+
+  /* Button styles */
+  .btn-primary {
+    @apply w-full bg-gradient-to-r from-blue-600 to-purple-600 text-white py-3 rounded-lg hover:from-blue-700 hover:to-purple-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 transition-all duration-200 font-semibold shadow-lg disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply w-full bg-gradient-to-r from-purple-600 to-pink-600 text-white py-3 rounded-lg hover:from-purple-700 hover:to-pink-700 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:ring-offset-2 transition-all duration-200 font-semibold shadow-lg disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-text {
+    @apply text-sm text-blue-600 hover:text-blue-500 font-medium transition duration-200;
+  }
+
+  .btn-back {
+    @apply text-sm text-gray-600 hover:text-gray-500 transition duration-200;
+  }
+
+  .btn-dialog {
+    @apply w-full bg-blue-600 text-white py-3 rounded-lg hover:bg-blue-700 transition duration-200 font-semibold;
+  }
+
+  /* Link styles */
+  .link-forgot {
+    @apply flex justify-end;
+  }
+
+  .link-signup {
+    @apply text-blue-600 hover:text-blue-500 font-medium transition duration-200;
+  }
+
+  /* Loading spinner */
+  .loading-spinner {
+    @apply w-5 h-5 border-2 border-white border-t-transparent rounded-full animate-spin mr-2;
+  }
+
+  .loading-container {
+    @apply flex items-center justify-center;
+  }
+
+  /* Message containers */
+  .success-message {
+    @apply bg-green-50 border border-green-200 rounded-lg p-4;
+  }
+
+  .success-text {
+    @apply text-green-700 text-sm;
+  }
+
+  .info-text {
+    @apply text-xs text-gray-500 mt-2 text-center;
+  }
+
+  /* Dialog/Modal styles */
+  .dialog-overlay {
+    @apply fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 z-50;
+  }
+
+  .dialog-container {
+    @apply bg-white rounded-2xl p-6 w-full max-w-sm shadow-xl;
+  }
+
+  .dialog-icon-wrapper {
+    @apply w-12 h-12 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-4;
+  }
+
+  .dialog-icon {
+    @apply text-red-600 text-2xl;
+  }
+
+  .dialog-title {
+    @apply text-lg font-semibold text-gray-900 text-center mb-2;
+  }
+
+  .dialog-message {
+    @apply text-gray-600 text-center mb-6;
+  }
+
+  /* Action buttons container */
+  .action-buttons {
+    @apply space-y-3;
+  }
+
+  /* Divider styles */
+  .divider {
+    @apply mt-6 text-center;
+  }
+
+  .divider-text {
+    @apply text-gray-600;
+  }
+
+  /* Responsive utilities */
+  @screen sm {
+    .login-title {
+      @apply text-5xl;
+    }
+  }
+
+  @screen md {
+    .login-card {
+      @apply max-w-lg;
+    }
+  }
+
+  @screen lg {
+    .login-card {
+      @apply max-w-xl;
+    }
+  }
+}
+
+/* Base layer - Global styles */
+@layer base {
+  /* Ensure all inputs have consistent styling */
+  input:disabled {
+    @apply bg-gray-50 cursor-not-allowed;
+  }
+
+  /* Remove number input spinners for code field */
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  input[type="number"] {
+    -moz-appearance: textfield;
+  }
+
+  /* Focus visible outline for accessibility */
+  button:focus-visible,
+  input:focus-visible {
+    @apply outline-none ring-2 ring-blue-500 ring-offset-2;
+  }
+}
+
+/* Custom animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out;
+}
+
+.animate-slide-in {
+  animation: slideIn 0.3s ease-out;
+}
+
+/* Print styles - hide dialogs when printing */
+@media print {
+  .dialog-overlay {
+    display: none;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    background: #3b82f6;
+    color: white;
+  }
+}

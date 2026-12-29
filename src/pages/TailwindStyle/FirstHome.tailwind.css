@@ -1,0 +1,121 @@
+/* FirstHome.tailwind.css */
+
+@import url("https://fonts.googleapis.com/css2?family=Vazir&display=swap");
+
+/* Main container */
+.home-container {
+  @apply bg-white h-screen flex justify-center items-center p-5;
+  font-family: "Vazir", sans-serif;
+}
+
+/* Content wrapper */
+.home-content {
+  @apply flex items-center gap-5 flex-wrap text-center justify-center;
+}
+
+/* Logo with grow, rotate and color transition */
+.home-logo {
+  @apply w-12 h-12;
+  filter: drop-shadow(0 0 8px #6366f1);
+  animation: growRotate 3s cubic-bezier(0.68, -0.55, 0.265, 1.55) forwards;
+}
+
+/* Title with gradient text and enhanced effects */
+.home-title {
+  @apply text-4xl font-bold;
+  background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 50%, #6366f1 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  opacity: 0;
+  animation:
+    fadeIn 2s ease-in 3s forwards,
+    glowPulse 2.5s ease-in-out infinite alternate 7s;
+}
+
+/* Keyframe animations */
+@keyframes growRotate {
+  0% {
+    transform: rotate(0deg) scale(1);
+    width: 3rem;
+    height: 3rem;
+    filter: drop-shadow(0 0 0px #6366f1);
+  }
+  50% {
+    filter: drop-shadow(0 0 12px #8b5cf6);
+  }
+  100% {
+    transform: rotate(360deg) scale(1.2);
+    width: 7.5rem;
+    height: 7.5rem;
+    filter: drop-shadow(0 0 20px #6366f1);
+  }
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes glowPulse {
+  0% {
+    text-shadow:
+      0 0 5px #3b82f6,
+      0 0 10px #8b5cf6;
+    letter-spacing: normal;
+  }
+  50% {
+    text-shadow:
+      0 0 15px #6366f1,
+      0 0 25px #a855f7;
+    letter-spacing: 2px;
+  }
+  100% {
+    text-shadow:
+      0 0 20px #3b82f6,
+      0 0 30px #8b5cf6;
+    letter-spacing: normal;
+  }
+}
+
+/* Optional: Add a subtle background pattern */
+.home-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: radial-gradient(
+    circle at 25% 50%,
+    rgba(59, 130, 246, 0.03) 0%,
+    transparent 50%
+  );
+  pointer-events: none;
+}
+
+/* Optional: Add hover effect to logo */
+.home-logo:hover {
+  animation-play-state: paused;
+  filter: drop-shadow(0 0 25px #8b5cf6);
+  transition: filter 0.3s ease;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .home-content {
+    @apply flex-col gap-8;
+  }
+
+  .home-title {
+    @apply text-3xl;
+    background: linear-gradient(135deg, #60a5fa 0%, #a78bfa 50%, #818cf8 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+  }
+
+  .home-logo {
+    @apply w-16 h-16;
+  }
+}

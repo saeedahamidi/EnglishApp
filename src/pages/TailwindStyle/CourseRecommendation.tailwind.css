@@ -1,0 +1,362 @@
+CourseRecommendationPage Tailwind CSS Styles
+
+/* Main container */
+.recommendation-container {
+  @apply min-h-screen bg-black text-gold py-8 px-4;
+}
+
+.recommendation-inner {
+  @apply max-w-6xl mx-auto;
+}
+
+/* Loading states */
+.loading-container {
+  @apply min-h-screen bg-black text-gold flex items-center justify-center;
+}
+
+.loading-content {
+  @apply text-center;
+}
+
+.loading-spinner {
+  @apply animate-spin rounded-full h-12 w-12 border-t-4 border-gold mx-auto mb-4;
+}
+
+.loading-text {
+  @apply text-xl;
+}
+
+.loading-subtext {
+  @apply text-gray-400 mt-2;
+}
+
+/* Header section */
+.header-container {
+  @apply text-center mb-8;
+}
+
+.header-title {
+  @apply text-4xl font-bold text-gold mb-2;
+}
+
+.header-message {
+  @apply text-gray-400 text-lg;
+}
+
+/* Error message */
+.error-container {
+  @apply text-center mb-6 p-4 bg-red-900/30 border border-red-600 rounded-lg;
+}
+
+.error-message {
+  @apply text-red-400;
+}
+
+/* No courses message */
+.no-courses-container {
+  @apply text-center py-12;
+}
+
+.no-courses-icon {
+  @apply text-6xl mb-4;
+}
+
+.no-courses-message {
+  @apply text-xl text-gray-400 mb-4;
+}
+
+.no-courses-submessage {
+  @apply text-gray-500;
+}
+
+/* Courses grid */
+.courses-grid {
+  @apply grid gap-6 md:grid-cols-2 lg:grid-cols-2;
+}
+
+/* Course card */
+.course-card {
+  @apply bg-zinc-900 rounded-xl p-6 shadow-2xl border border-gold hover:border-yellow-500 transition duration-300 relative;
+}
+
+/* Match badge */
+.match-badge {
+  @apply absolute -top-3 -right-3 px-3 py-1 rounded-full text-xs font-bold border border-gold;
+}
+
+.match-perfect {
+  @apply text-green-400 bg-green-900/20;
+}
+
+.match-great {
+  @apply text-yellow-400 bg-yellow-900/20;
+}
+
+.match-good {
+  @apply text-orange-400 bg-orange-900/20;
+}
+
+.match-fair {
+  @apply text-red-400 bg-red-900/20;
+}
+
+.match-related {
+  @apply text-gray-400 bg-gray-900/20;
+}
+
+/* Course header */
+.course-header {
+  @apply flex justify-between items-start mb-4;
+}
+
+.course-info {
+  @apply flex-1;
+}
+
+.course-title {
+  @apply text-xl font-bold text-white mb-1;
+}
+
+.course-description {
+  @apply text-gray-300 text-sm mb-2 line-clamp-2;
+}
+
+.match-percentage {
+  @apply text-right ml-4;
+}
+
+.percentage-text {
+  @apply text-2xl font-bold;
+}
+
+.percentage-label {
+  @apply text-xs text-gray-400;
+}
+
+/* Match details */
+.match-details {
+  @apply mb-4;
+}
+
+.match-title {
+  @apply text-sm text-gold font-semibold mb-2;
+}
+
+.match-tags {
+  @apply flex flex-wrap gap-1;
+}
+
+.match-tag {
+  @apply bg-green-900/50 text-green-300 text-xs px-2 py-1 rounded;
+}
+
+/* Course metadata */
+.course-metadata {
+  @apply flex flex-wrap gap-2 mb-4;
+}
+
+.metadata-level {
+  @apply bg-blue-900/50 text-blue-300 text-xs px-2 py-1 rounded;
+}
+
+.metadata-target {
+  @apply bg-green-900/50 text-green-300 text-xs px-2 py-1 rounded;
+}
+
+.metadata-content {
+  @apply bg-purple-900/50 text-purple-300 text-xs px-2 py-1 rounded;
+}
+
+.metadata-highlight {
+  @apply ring-1;
+}
+
+.level-highlight {
+  @apply ring-blue-400;
+}
+
+.target-highlight {
+  @apply ring-green-400;
+}
+
+.content-highlight {
+  @apply ring-purple-400;
+}
+
+/* Media previews */
+.media-previews {
+  @apply mb-4;
+}
+
+.video-preview {
+  @apply mb-2;
+}
+
+.video-player {
+  @apply w-full rounded-lg max-h-32 object-cover;
+}
+
+.images-preview {
+  @apply flex gap-2;
+}
+
+.image-thumbnail {
+  @apply w-20 h-20 object-cover rounded-lg border border-gold;
+}
+
+/* Course stats */
+.course-stats {
+  @apply flex justify-between items-center text-xs text-gray-400 mb-4;
+}
+
+/* Enrollment button */
+.enroll-button {
+  @apply w-full bg-gold hover:bg-yellow-500 text-black font-bold py-3 rounded-lg transition duration-200 flex items-center justify-center space-x-2;
+}
+
+/* Line clamp utility (if not provided by Tailwind) */
+.line-clamp-2 {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .courses-grid {
+    @apply grid-cols-1;
+  }
+
+  .course-header {
+    @apply flex-col;
+  }
+
+  .match-percentage {
+    @apply ml-0 mt-2 text-left;
+  }
+
+  .images-preview {
+    @apply justify-center;
+  }
+
+  .course-stats {
+    @apply grid grid-cols-2 gap-2 text-center;
+  }
+}
+
+@media (max-width: 640px) {
+  .recommendation-container {
+    @apply py-4 px-2;
+  }
+
+  .header-title {
+    @apply text-3xl;
+  }
+
+  .course-card {
+    @apply p-4;
+  }
+
+  .match-badge {
+    @apply -top-2 -right-2 px-2 py-1 text-xs;
+  }
+}
+
+/* Custom animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.course-card {
+  animation: fadeIn 0.5s ease-out;
+}
+
+/* Hover effects */
+.course-card:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 20px 25px -5px rgba(0, 0, 0, 0.3),
+    0 10px 10px -5px rgba(0, 0, 0, 0.2);
+}
+
+/* Custom scrollbar for webkit browsers */
+.recommendation-container ::-webkit-scrollbar {
+  width: 6px;
+}
+
+.recommendation-container ::-webkit-scrollbar-track {
+  @apply bg-zinc-800;
+}
+
+.recommendation-container ::-webkit-scrollbar-thumb {
+  @apply bg-gold rounded;
+}
+
+.recommendation-container ::-webkit-scrollbar-thumb:hover {
+  @apply bg-yellow-500;
+}
+
+/* Print styles */
+@media print {
+  .recommendation-container {
+    @apply bg-white text-black;
+  }
+
+  .course-card {
+    @apply bg-white border-black shadow-none;
+  }
+
+  .enroll-button {
+    @apply hidden;
+  }
+
+  .match-badge {
+    @apply border-black text-black bg-gray-200;
+  }
+}
+
+/* Accessibility improvements */
+@media (prefers-reduced-motion: reduce) {
+  .course-card {
+    animation: none;
+    transition: none;
+  }
+
+  .loading-spinner {
+    animation: none;
+    border: 2px solid #d1d5db;
+  }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .course-card {
+    @apply border-2;
+  }
+
+  .match-badge {
+    @apply border-2;
+  }
+
+  .metadata-level,
+  .metadata-target,
+  .metadata-content {
+    @apply border border-current;
+  }
+}
+
+/* Dark mode support (if needed) */
+@media (prefers-color-scheme: dark) {
+  /* Already dark by design, but ensure compatibility */
+  .recommendation-container {
+    color-scheme: dark;
+  }
+}
