@@ -46,7 +46,7 @@ const SettingsPage = () => {
 
         console.log('⚙️ Fetching settings for user:', userId);
 
-        const response = await fetch(`http://localhost:5000/api/settings/${userId}`, {
+        const response = await fetch(`https://englishapp-bf4s.onrender.com/api/settings/${userId}`, {
           headers: {
             'Authorization': `Bearer ${token}`,
             'Content-Type': 'application/json'
@@ -117,7 +117,7 @@ const SettingsPage = () => {
       
       console.log('💾 Saving settings:', settingsData);
 
-      const response = await fetch(`http://localhost:5000/api/settings/${userId}`, {
+      const response = await fetch(`https://englishapp-bf4s.onrender.com/api/settings/${userId}`, {
         method: 'PUT',
         headers: {
           'Authorization': `Bearer ${token}`,
@@ -149,7 +149,7 @@ const SettingsPage = () => {
       try {
         const userId = user?.id || localStorage.getItem('userId');
         
-        const response = await fetch(`http://localhost:5000/api/settings/${userId}/reset`, {
+        const response = await fetch(`https://englishapp-bf4s.onrender.com/api/settings/${userId}/reset`, {
           method: 'POST',
           headers: {
             'Authorization': `Bearer ${token}`

@@ -37,7 +37,7 @@ const ProfilePage = () => {
 
         console.log('📱 Fetching profile for user:', userId);
 
-        const response = await fetch(`http://localhost:5000/api/profile/${userId}`, {
+        const response = await fetch(`https://englishapp-bf4s.onrender.com/api/profile/${userId}`, {
           headers: {
             'Authorization': `Bearer ${token}`,
             'Content-Type': 'application/json'
@@ -128,7 +128,7 @@ const ProfilePage = () => {
       setSaving(true);
       const userId = user?.id || localStorage.getItem('userId');
       
-      const response = await fetch(`http://localhost:5000/api/profile/${userId}`, {
+      const response = await fetch(`https://englishapp-bf4s.onrender.com/api/profile/${userId}`, {
         method: 'PUT',
         headers: {
           'Authorization': `Bearer ${token}`,
@@ -185,7 +185,7 @@ const ProfilePage = () => {
     try {
       const userId = user?.id || localStorage.getItem('userId');
       
-      const response = await fetch(`http://localhost:5000/api/profile/${userId}/change-password`, {
+      const response = await fetch(`https://englishapp-bf4s.onrender.com/api/profile/${userId}/change-password`, {
         method: 'POST',
         headers: {
           'Authorization': `Bearer ${token}`,
@@ -218,7 +218,7 @@ const ProfilePage = () => {
       
       const userId = user?.id || localStorage.getItem('userId');
       
-      const response = await fetch(`http://localhost:5000/api/profile/${userId}/upload-image`, {
+      const response = await fetch(`https://englishapp-bf4s.onrender.com/api/profile/${userId}/upload-image`, {
         method: 'POST',
         headers: {
           'Authorization': `Bearer ${token}`
@@ -293,7 +293,7 @@ const ProfilePage = () => {
                 <div className="relative w-24 h-24 mx-auto mb-4">
                   {profileData.profileImage ? (
                     <img
-                      src={`http://localhost:5000${profileData.profileImage}`}
+                      src={`https://englishapp-bf4s.onrender.com${profileData.profileImage}`}
                       alt={profileData.name}
                       className="w-full h-full rounded-full object-cover"
                     />

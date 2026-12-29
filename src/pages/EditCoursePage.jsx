@@ -3,7 +3,7 @@ import { useParams, useNavigate } from "react-router-dom";
 import axios from "axios";
 import { useAuth } from "../context/AuthContext";
 
-const BASE_URL = "http://localhost:5000";
+const BASE_URL = "https://englishapp-bf4s.onrender.com";
 
 export default function EditCoursePage() {
   const { id } = useParams();
@@ -961,7 +961,7 @@ export default function EditCoursePage() {
 // import { useParams, useNavigate } from "react-router-dom";
 // import axios from "axios";
 
-// const BASE_URL = "http://localhost:5000";
+// const BASE_URL = "https://englishapp-bf4s.onrender.com";
 
 // export default function EditCoursePage() {
 //   const { id } = useParams();

@@ -33,15 +33,15 @@ const fetchDashboardData = async () => {
     }
 
     // Fetch enrolled courses
-    const enrolledRes = await fetch(`http://localhost:5000/api/enrollment/user/${userId}/courses`);
+    const enrolledRes = await fetch(`https://englishapp-bf4s.onrender.com/api/enrollment/user/${userId}/courses`);
     const enrolledData = await enrolledRes.json();
     
     // Fetch stats
-    const statsRes = await fetch(`http://localhost:5000/api/learners/${userId}/stats`);
+    const statsRes = await fetch(`https://englishapp-bf4s.onrender.com/api/learners/${userId}/stats`);
     const statsData = await statsRes.json();
     
     // Fetch recommended courses
-    const recommendedRes = await fetch(`http://localhost:5000/api/learner-flow/${userId}/recommendations`);
+    const recommendedRes = await fetch(`https://englishapp-bf4s.onrender.com/api/learner-flow/${userId}/recommendations`);
     const recommendedData = await recommendedRes.json();
     
     if (enrolledData.success) {
@@ -233,7 +233,7 @@ const fetchDashboardData = async () => {
                         <div className="flex items-start space-x-4">
                           {course.coverImage && (
                             <img
-                              src={course.coverImage.startsWith('http') ? course.coverImage : `http://localhost:5000${course.coverImage}`}
+                              src={course.coverImage.startsWith('http') ? course.coverImage : `https://englishapp-bf4s.onrender.com${course.coverImage}`}
                               alt={course.title}
                               className="w-20 h-20 object-cover rounded-lg"
                               onError={(e) => {

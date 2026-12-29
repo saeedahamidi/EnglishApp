@@ -418,7 +418,7 @@ const StudentWritingExercise = ({ exercise, courseId, onClose, onSubmitted }) =>
                         </p>
                         {exercise.audioUrl && (
                             <audio controls className="w-full">
-                                <source src={`${process.env.REACT_APP_API_URL || 'http://localhost:5000'}${exercise.audioUrl}`} type="audio/mpeg" />
+                                <source src={`${process.env.REACT_APP_API_URL || 'https://englishapp-bf4s.onrender.com'}${exercise.audioUrl}`} type="audio/mpeg" />
                                 Your browser does not support the audio tag.
                             </audio>
                         )}
@@ -641,7 +641,7 @@ const StudentWritingExercise = ({ exercise, courseId, onClose, onSubmitted }) =>
                 <div className="bg-blue-50 dark:bg-blue-900/20 rounded-xl p-4">
                     <h4 className="text-md font-semibold text-blue-800 mb-2">🎧 Audio:</h4>
                     <audio controls className="w-full" key={exercise.audioUrl}>
-                        <source src={`${process.env.REACT_APP_API_URL || 'http://localhost:5000'}${exercise.audioUrl}`} type="audio/mpeg" />
+                        <source src={`${process.env.REACT_APP_API_URL || 'https://englishapp-bf4s.onrender.com'}${exercise.audioUrl}`} type="audio/mpeg" />
                         Your browser does not support the audio tag.
                     </audio>
                 </div>

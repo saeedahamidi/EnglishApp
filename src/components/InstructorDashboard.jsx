@@ -34,7 +34,7 @@ const InstructorDashboard = () => {
       console.log('🟡 User ID:', userId);
       console.log('🟡 User Role:', user.role);
 
-      const response = await fetch(`http://localhost:5000/api/courses/creator/all-courses?userId=${userId}`, {
+      const response = await fetch(`https://englishapp-bf4s.onrender.com/api/courses/creator/all-courses?userId=${userId}`, {
         headers: {
           'Content-Type': 'application/json'
         }
@@ -90,7 +90,7 @@ const InstructorDashboard = () => {
     if (!window.confirm('Are you sure you want to delete this course? This action cannot be undone.')) return;
 
     try {
-      const response = await fetch(`http://localhost:5000/api/courses/${courseId}`, {
+      const response = await fetch(`https://englishapp-bf4s.onrender.com/api/courses/${courseId}`, {
         method: 'DELETE',
         headers: {
           'Authorization': `Bearer ${token}`,
@@ -117,7 +117,7 @@ const InstructorDashboard = () => {
     if (!window.confirm(`Are you sure you want to ${action} this course?`)) return;
 
     try {
-      const response = await fetch(`http://localhost:5000/api/courses/${courseId}/publish`, {
+      const response = await fetch(`https://englishapp-bf4s.onrender.com/api/courses/${courseId}/publish`, {
         method: 'PATCH',
         headers: {
           'Authorization': `Bearer ${token}`,

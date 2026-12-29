@@ -15,7 +15,7 @@ import { ReadingProvider } from '../context/ReadingContext';
 import { ListeningProvider } from '../context/ListeningContext';
 import ListeningPanel from '../components/ListeningPanel';
 
-const BASE_URL = "http://localhost:5000";
+const BASE_URL = "https://englishapp-bf4s.onrender.com";
 
 // Reading Panel Component
 const ReadingPanel = ({ lesson, onClose, enrolled }) => {
@@ -3071,7 +3071,7 @@ export default function CourseDetailPage() {
 // import { ListeningProvider } from '../context/ListeningContext';
 // import ListeningPanel from '../components/ListeningPanel';
 
-// const BASE_URL = "http://localhost:5000";
+// const BASE_URL = "https://englishapp-bf4s.onrender.com";
 
 // // Reading Panel Component
 // const ReadingPanel = ({ lesson, onClose, enrolled }) => {
@@ -5818,7 +5818,7 @@ export default function CourseDetailPage() {
 //                         </p>
 //                         {exercise.audioUrl && (
 //                           <audio controls className="w-full mt-2 rounded-lg">
-//                             <source src={`${process.env.REACT_APP_API_URL || 'http://localhost:5000'}${exercise.audioUrl}`} type="audio/mpeg" />
+//                             <source src={`${process.env.REACT_APP_API_URL || 'https://englishapp-bf4s.onrender.com'}${exercise.audioUrl}`} type="audio/mpeg" />
 //                             Your browser does not support the audio tag.
 //                           </audio>
 //                         )}

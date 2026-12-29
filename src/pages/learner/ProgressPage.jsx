@@ -17,7 +17,7 @@ const ProgressPage = () => {
 const fetchProgressData = async () => {
   try {
     const userId = localStorage.getItem('userId');
-    const response = await fetch(`http://localhost:5000/api/progress/user/${userId}?range=${timeRange}`);
+    const response = await fetch(`https://englishapp-bf4s.onrender.com/api/progress/user/${userId}?range=${timeRange}`);
     const data = await response.json();
     
     if (data.success) {

@@ -27,7 +27,7 @@ const PaymentPage = () => {
   const fetchCourseDetails = async () => {
     try {
       setLoading(true);
-      const response = await fetch(`http://localhost:5000/api/courses/${courseId}`);
+      const response = await fetch(`https://englishapp-bf4s.onrender.com/api/courses/${courseId}`);
       const data = await response.json();
       
       if (data.success) {
@@ -49,7 +49,7 @@ const PaymentPage = () => {
     if (!couponCode.trim()) return;
     
     try {
-      const response = await fetch(`http://localhost:5000/api/payments/validate-coupon`, {
+      const response = await fetch(`https://englishapp-bf4s.onrender.com/api/payments/validate-coupon`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ couponCode, courseId })
@@ -118,7 +118,7 @@ const PaymentPage = () => {
         ...(paymentMethod === 'credit_card' && { cardDetails })
       };
 
-      const response = await fetch('http://localhost:5000/api/payments/process', {
+      const response = await fetch('https://englishapp-bf4s.onrender.com/api/payments/process', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(paymentData)
@@ -144,7 +144,7 @@ const PaymentPage = () => {
 
   const enrollInCourse = async () => {
     try {
-      const response = await fetch(`http://localhost:5000/api/enrollment/${courseId}/enroll`, {
+      const response = await fetch(`https://englishapp-bf4s.onrender.com/api/enrollment/${courseId}/enroll`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ userId: user.id })
@@ -195,7 +195,7 @@ const PaymentPage = () => {
               <div className="flex items-start space-x-4 mb-6 p-4 border border-gray-200 dark:border-gray-700 rounded-lg">
                 {course.coverImage && (
                   <img
-                    src={`http://localhost:5000${course.coverImage}`}
+                    src={`https://englishapp-bf4s.onrender.com${course.coverImage}`}
                     alt={course.title}
                     className="w-20 h-20 object-cover rounded-lg"
                     onError={(e) => {

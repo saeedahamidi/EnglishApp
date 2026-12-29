@@ -16,7 +16,7 @@ const YouTubeManager = ({ onVideosAdded, initialVideos = [] }) => {
   const [pendingVideo, setPendingVideo] = useState(null);
   const [userId, setUserId] = useState(null);
 
-  const BASE_URL = "http://localhost:5000";
+  const BASE_URL = "https://englishapp-bf4s.onrender.com";
 
   // Get userId from localStorage
   useEffect(() => {

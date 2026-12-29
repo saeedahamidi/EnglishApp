@@ -53,7 +53,7 @@ export default function LoginFormPage() {
     try {
       console.log('🟡 Sending reset code to:', formData.email);
       
-      const response = await fetch('http://localhost:5000/api/auth/send-reset-code', {
+      const response = await fetch('https://englishapp-bf4s.onrender.com/api/auth/send-reset-code', {
         method: 'POST',
         headers: { 
           'Content-Type': 'application/json' 

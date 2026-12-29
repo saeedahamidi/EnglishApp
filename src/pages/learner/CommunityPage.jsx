@@ -20,9 +20,9 @@ const CommunityPage = () => {
     try {
       setLoading(true);
       const [postsRes, topicsRes, usersRes] = await Promise.all([
-        fetch('http://localhost:5000/api/community/posts'),
-        fetch('http://localhost:5000/api/community/topics'),
-        fetch('http://localhost:5000/api/community/active-users')
+        fetch('https://englishapp-bf4s.onrender.com/api/community/posts'),
+        fetch('https://englishapp-bf4s.onrender.com/api/community/topics'),
+        fetch('https://englishapp-bf4s.onrender.com/api/community/active-users')
       ]);
 
       const postsData = await postsRes.json();
@@ -47,7 +47,7 @@ const CommunityPage = () => {
     }
 
     try {
-      const response = await fetch('http://localhost:5000/api/community/posts', {
+      const response = await fetch('https://englishapp-bf4s.onrender.com/api/community/posts', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -71,7 +71,7 @@ const CommunityPage = () => {
 
   const handleLike = async (postId) => {
     try {
-      await fetch(`http://localhost:5000/api/community/posts/${postId}/like`, {
+      await fetch(`https://englishapp-bf4s.onrender.com/api/community/posts/${postId}/like`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ userId: user.id })
@@ -92,7 +92,7 @@ const CommunityPage = () => {
     if (!commentText.trim()) return;
 
     try {
-      const response = await fetch(`http://localhost:5000/api/community/posts/${postId}/comments`, {
+      const response = await fetch(`https://englishapp-bf4s.onrender.com/api/community/posts/${postId}/comments`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

@@ -31,7 +31,7 @@ const BrowseCoursesPage = () => {
   const fetchCourses = async () => {
     try {
       setLoading(true);
-      const response = await fetch('http://localhost:5000/api/courses');
+      const response = await fetch('https://englishapp-bf4s.onrender.com/api/courses');
       const data = await response.json();
       
       if (data.success) {
@@ -58,7 +58,7 @@ const BrowseCoursesPage = () => {
     for (const course of courses) {
       try {
         const response = await fetch(
-          `http://localhost:5000/api/enrollment/status/${course._id}/${userId}`
+          `https://englishapp-bf4s.onrender.com/api/enrollment/status/${course._id}/${userId}`
         );
         const data = await response.json();
         statusMap[course._id] = data.isEnrolled || false;
@@ -77,7 +77,7 @@ const BrowseCoursesPage = () => {
     
     try {
       const response = await fetch(
-        `http://localhost:5000/api/enrollment/status/${courseId}/${user.id}`
+        `https://englishapp-bf4s.onrender.com/api/enrollment/status/${courseId}/${user.id}`
       );
       const data = await response.json();
       return data.isEnrolled || false;
@@ -96,7 +96,7 @@ const BrowseCoursesPage = () => {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/enrollment/${course._id}/enroll`,
+        `https://englishapp-bf4s.onrender.com/api/enrollment/${course._id}/enroll`,
         {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
@@ -460,7 +460,7 @@ const BrowseCoursesPage = () => {
                 <div className="relative h-48 overflow-hidden">
                   {course.coverImage ? (
                     <img
-                      src={`http://localhost:5000${course.coverImage}`}
+                      src={`https://englishapp-bf4s.onrender.com${course.coverImage}`}
                       alt={course.title}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                       onError={(e) => {

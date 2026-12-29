@@ -27,7 +27,7 @@
 
 //       try {
 //         // Step 1: Verify payment with backend
-//         const paymentResponse = await fetch(`http://localhost:5000/api/payment/verify`, {
+//         const paymentResponse = await fetch(`https://englishapp-bf4s.onrender.com/api/payment/verify`, {
 //           method: 'POST',
 //           headers: {
 //             'Content-Type': 'application/json',
@@ -47,7 +47,7 @@
 //         }
 
 //         // Step 2: Enroll user in course
-//         const enrollResponse = await fetch(`http://localhost:5000/api/enrollment/${courseId}/enroll`, {
+//         const enrollResponse = await fetch(`https://englishapp-bf4s.onrender.com/api/enrollment/${courseId}/enroll`, {
 //           method: 'POST',
 //           headers: {
 //             'Content-Type': 'application/json',
@@ -65,7 +65,7 @@
 //           setEnrollment(enrollData.enrollment);
           
 //           // Step 3: Fetch course details
-//           const courseResponse = await fetch(`http://localhost:5000/api/courses/${courseId}`);
+//           const courseResponse = await fetch(`https://englishapp-bf4s.onrender.com/api/courses/${courseId}`);
 //           const courseData = await courseResponse.json();
           
 //           if (courseData.success) {
@@ -73,7 +73,7 @@
 //           }
           
 //           // Step 4: Send enrollment email (optional)
-//           await fetch(`http://localhost:5000/api/email/enrollment-confirmation`, {
+//           await fetch(`https://englishapp-bf4s.onrender.com/api/email/enrollment-confirmation`, {
 //             method: 'POST',
 //             headers: {
 //               'Content-Type': 'application/json',

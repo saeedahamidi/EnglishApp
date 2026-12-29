@@ -60,7 +60,7 @@ export function AuthProvider({ children }) {
       try {
         console.log('🟡 Verifying token with backend...');
         
-        const response = await fetch(`http://localhost:5000/api/auth/me`, {
+        const response = await fetch(`https://englishapp-bf4s.onrender.com/api/auth/me`, {
           headers: {
             'Authorization': `Bearer ${storedToken}`,
             'Content-Type': 'application/json'
@@ -98,9 +98,9 @@ export function AuthProvider({ children }) {
 
   const login = async (email, password) => {
     try {
-      console.log('🟡 Sending login request to:', 'http://localhost:5000/api/auth/login');
+      console.log('🟡 Sending login request to:', 'https://englishapp-bf4s.onrender.com/api/auth/login');
       
-      const response = await fetch('http://localhost:5000/api/auth/login', {
+      const response = await fetch('https://englishapp-bf4s.onrender.com/api/auth/login', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -142,7 +142,7 @@ export function AuthProvider({ children }) {
     try {
       console.log('🟡 Sending reset code login request...');
       
-      const response = await fetch('http://localhost:5000/api/auth/verify-reset-code', {
+      const response = await fetch('https://englishapp-bf4s.onrender.com/api/auth/verify-reset-code', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -182,9 +182,9 @@ export function AuthProvider({ children }) {
 
   const signup = async (userData) => {
     try {
-      console.log('🟡 Sending signup request to:', 'http://localhost:5000/api/auth/register');
+      console.log('🟡 Sending signup request to:', 'https://englishapp-bf4s.onrender.com/api/auth/register');
       
-      const response = await fetch('http://localhost:5000/api/auth/register', {
+      const response = await fetch('https://englishapp-bf4s.onrender.com/api/auth/register', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

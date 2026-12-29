@@ -5,7 +5,7 @@ export const enrollmentHelpers = {
   async checkEnrollment(courseId, userId) {
     try {
       const response = await fetch(
-        `http://localhost:5000/api/enrollment/status/${courseId}/${userId}`
+        `https://englishapp-bf4s.onrender.com/api/enrollment/status/${courseId}/${userId}`
       );
       const data = await response.json();
       return data.isEnrolled;
@@ -19,7 +19,7 @@ export const enrollmentHelpers = {
   async getEnrolledCourses(userId) {
     try {
       const response = await fetch(
-        `http://localhost:5000/api/enrollment/user/${userId}/courses`
+        `https://englishapp-bf4s.onrender.com/api/enrollment/user/${userId}/courses`
       );
       const data = await response.json();
       return data.courses || [];
@@ -33,7 +33,7 @@ export const enrollmentHelpers = {
   async enroll(courseId, userId) {
     try {
       const response = await fetch(
-        `http://localhost:5000/api/enrollment/${courseId}/enroll`,
+        `https://englishapp-bf4s.onrender.com/api/enrollment/${courseId}/enroll`,
         {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },

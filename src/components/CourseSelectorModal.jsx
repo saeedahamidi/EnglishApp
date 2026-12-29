@@ -14,7 +14,7 @@ const CourseSelectorModal = ({ isOpen, onClose, onSelectCourse, userId }) => {
 
   const fetchUserCourses = async () => {
     try {
-      const response = await fetch(`http://localhost:5000/api/courses/creator/all-courses?userId=${userId}`);
+      const response = await fetch(`https://englishapp-bf4s.onrender.com/api/courses/creator/all-courses?userId=${userId}`);
       const data = await response.json();
       
       if (data.success) {

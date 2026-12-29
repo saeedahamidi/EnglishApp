@@ -6,7 +6,7 @@ import { useAuth } from '../context/AuthContext';
 import { WritingProvider } from '../context/WritingContext';
 import CourseWritingPanel from '../components/CourseWritingPanel';
 
-const BASE_URL = "http://localhost:5000";
+const BASE_URL = "https://englishapp-bf4s.onrender.com";
 
 export default function CreateCoursePage() {
   const navigate = useNavigate(); 

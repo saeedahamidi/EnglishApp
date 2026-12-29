@@ -29,7 +29,7 @@ const GoalsPage = () => {
     const fetchRecommendations = async () => {
       try {
         const userId = localStorage.getItem('userId');
-        const response = await fetch(`http://localhost:5000/api/learner-flow/${userId}/recommendations`);
+        const response = await fetch(`https://englishapp-bf4s.onrender.com/api/learner-flow/${userId}/recommendations`);
         const data = await response.json();
         
         if (data.success) {
@@ -57,7 +57,7 @@ const GoalsPage = () => {
     
     // 1. Update flow status in database
     try {
-      const response = await fetch(`http://localhost:5000/api/learner-flow/${userId}/update-flow`, {
+      const response = await fetch(`https://englishapp-bf4s.onrender.com/api/learner-flow/${userId}/update-flow`, {
         method: 'POST',
         headers: { 
           'Content-Type': 'application/json',

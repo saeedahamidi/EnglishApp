@@ -2,7 +2,7 @@
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 
-const BASE_URL = "http://localhost:5000";
+const BASE_URL = "https://englishapp-bf4s.onrender.com";
 
 const CommunityForum = ({ courseId }) => {
   const [posts, setPosts] = useState([]);

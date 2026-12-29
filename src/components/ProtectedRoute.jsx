@@ -16,7 +16,7 @@ const ProtectedRoute = ({ children, role = null, requireAuth = true }) => {
       
       try {
         setCheckingFlow(true);
-        const response = await fetch(`http://localhost:5000/api/learner-flow/${user.id}/flow-status`);
+        const response = await fetch(`https://englishapp-bf4s.onrender.com/api/learner-flow/${user.id}/flow-status`);
         const data = await response.json();
         
         if (data.success) {

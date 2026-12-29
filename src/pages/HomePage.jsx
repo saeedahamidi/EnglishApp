@@ -57,7 +57,7 @@ export default function HomePage() {
   // Fetch global stats
   const fetchGlobalStats = async () => {
     try {
-      const coursesRes = await fetch('http://localhost:5000/api/courses');
+      const coursesRes = await fetch('https://englishapp-bf4s.onrender.com/api/courses');
       const coursesData = await coursesRes.json();
       
       setRealStats({
@@ -78,7 +78,7 @@ export default function HomePage() {
     if (!user || user.role !== 'learner') return;
     
     try {
-      const response = await fetch(`http://localhost:5000/api/learners/${user.id}/courses`, {
+      const response = await fetch(`https://englishapp-bf4s.onrender.com/api/learners/${user.id}/courses`, {
         headers: { 'Authorization': `Bearer ${token}` }
       });
       const data = await response.json();
@@ -97,7 +97,7 @@ export default function HomePage() {
     if (!user || user.role !== 'creator') return;
     
     try {
-      const response = await fetch('http://localhost:5000/api/courses/instructor/my-courses', {
+      const response = await fetch('https://englishapp-bf4s.onrender.com/api/courses/instructor/my-courses', {
         headers: { 'Authorization': `Bearer ${token}` }
       });
       const data = await response.json();

@@ -4,7 +4,7 @@ import axios from 'axios';
 
 const ListeningContext = createContext();
 
-const BASE_URL = 'http://localhost:5000';
+const BASE_URL = 'https://englishapp-bf4s.onrender.com';
 
 export const useListening = () => {
   const context = useContext(ListeningContext);

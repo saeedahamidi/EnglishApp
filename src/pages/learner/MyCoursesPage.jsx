@@ -25,20 +25,20 @@ const MyCoursesPage = () => {
         return;
       }
 
-      const response = await fetch(`http://localhost:5000/api/enrollment/user/${userId}/courses`);
+      const response = await fetch(`https://englishapp-bf4s.onrender.com/api/enrollment/user/${userId}/courses`);
       const data = await response.json();
       
       if (data.success) {
         setCourses(data.courses || []);
       } else {
         // Fallback: Try to get enrolled courses from user endpoint
-        const userResponse = await fetch(`http://localhost:5000/api/users/${userId}`);
+        const userResponse = await fetch(`https://englishapp-bf4s.onrender.com/api/users/${userId}`);
         const userData = await userResponse.json();
         
         if (userData.success && userData.user.enrolledCourses) {
           // Get course details for each enrolled course
           const coursePromises = userData.user.enrolledCourses.map(async (enrollment) => {
-            const courseRes = await fetch(`http://localhost:5000/api/courses/${enrollment.courseId}`);
+            const courseRes = await fetch(`https://englishapp-bf4s.onrender.com/api/courses/${enrollment.courseId}`);
             const courseData = await courseRes.json();
             return {
               ...courseData.course,
@@ -170,7 +170,7 @@ const MyCoursesPage = () => {
                 <div className="relative h-48 overflow-hidden">
                   {course.coverImage ? (
                     <img
-                      src={`http://localhost:5000${course.coverImage}`}
+                      src={`https://englishapp-bf4s.onrender.com${course.coverImage}`}
                       alt={course.title}
                       className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
                       onError={(e) => {

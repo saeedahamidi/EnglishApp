@@ -3,7 +3,7 @@ import React, { useState, useEffect } from 'react';
 import { useWriting } from '../context/WritingContext';
 import axios from 'axios';
 
-const BASE_URL = process.env.REACT_APP_API_URL || "http://localhost:5000";
+const BASE_URL = process.env.REACT_APP_API_URL || "https://englishapp-bf4s.onrender.com";
 
 const CourseWritingPanel = ({ onLessonCreated, onLessonDeleted, initialLessons = [], courseId }) => {
   const { addWritingLesson, loading, writingLessons: contextLessons } = useWriting();

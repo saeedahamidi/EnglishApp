@@ -1,7 +1,7 @@
 // src/services/grammarAPI.js
 
 // Remove /api from BASE_URL - only protocol and host
-const BASE_URL = process.env.REACT_APP_API_URL || 'http://localhost:5000';
+const BASE_URL = process.env.REACT_APP_API_URL || 'https://englishapp-bf4s.onrender.com';
 
 // Submit writing with LanguageTool API
 export const submitWritingWithLanguageTool = async (courseId, exerciseId, submission) => {

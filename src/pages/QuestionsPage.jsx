@@ -149,7 +149,7 @@ const QuestionsPage = () => {
       }
 
       // 1. Save answers to database
-      const answersResponse = await fetch("http://localhost:5000/api/answers", {
+      const answersResponse = await fetch("https://englishapp-bf4s.onrender.com/api/answers", {
         method: "POST",
         headers: { 
           "Content-Type": "application/json",
@@ -171,7 +171,7 @@ const QuestionsPage = () => {
       console.log('✅ [QuestionsPage] Answers saved:', answersData.answerId);
 
       // 2. Update flow status in database
-      const flowResponse = await fetch(`http://localhost:5000/api/learner-flow/${currentUserId}/update-flow`, {
+      const flowResponse = await fetch(`https://englishapp-bf4s.onrender.com/api/learner-flow/${currentUserId}/update-flow`, {
         method: "POST",
         headers: { 
           "Content-Type": "application/json",
@@ -518,7 +518,7 @@ export default QuestionsPage;
 //     }
 
 //     // 1. Save answers to database
-//     const answersResponse = await fetch("http://localhost:5000/api/answers", {
+//     const answersResponse = await fetch("https://englishapp-bf4s.onrender.com/api/answers", {
 //       method: "POST",
 //       headers: { 
 //         "Content-Type": "application/json",
@@ -540,7 +540,7 @@ export default QuestionsPage;
 //     console.log('✅ [QuestionsPage] Answers saved:', answersData.answerId);
 
 //     // 2. Update flow status in database
-//     const flowResponse = await fetch(`http://localhost:5000/api/learner-flow/${userId}/update-flow`, {
+//     const flowResponse = await fetch(`https://englishapp-bf4s.onrender.com/api/learner-flow/${userId}/update-flow`, {
 //       method: "POST",
 //       headers: { 
 //         "Content-Type": "application/json",
@@ -608,7 +608,7 @@ export default QuestionsPage;
 // //     }
 
 // //     // 1. Save to UserAnswers collection
-// //     const answersResponse = await fetch("http://localhost:5000/api/answers", {
+// //     const answersResponse = await fetch("https://englishapp-bf4s.onrender.com/api/answers", {
 // //       method: "POST",
 // //       headers: { 
 // //         "Content-Type": "application/json",
@@ -631,7 +631,7 @@ export default QuestionsPage;
 
 // //     // 2. Try to update flow status
 // //     try {
-// //       const flowResponse = await fetch(`http://localhost:5000/api/flow-status/${userId}/complete-questions`, {
+// //       const flowResponse = await fetch(`https://englishapp-bf4s.onrender.com/api/flow-status/${userId}/complete-questions`, {
 // //         method: "POST",
 // //         headers: { 
 // //           "Content-Type": "application/json",
@@ -694,7 +694,7 @@ export default QuestionsPage;
 //   //     // استخراج فقط مقادیر پاسخ برای بک‌اند
 //   //     const answerValues = userAnswers.map(item => item.answer);
 
-//   //     const response = await fetch("http://localhost:5000/api/answers", {
+//   //     const response = await fetch("https://englishapp-bf4s.onrender.com/api/answers", {
 //   //       method: "POST",
 //   //       headers: { 
 //   //         "Content-Type": "application/json"

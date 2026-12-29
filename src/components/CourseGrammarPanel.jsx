@@ -591,7 +591,7 @@ const CourseGrammarPanel = ({ courseId, grammarLessons, userId }) => {
     gradeDistribution: {}
   });
 
-  const BASE_URL = "http://localhost:5000/api";
+  const BASE_URL = "https://englishapp-bf4s.onrender.com/api";
 
   // بارگذاری پیشرفت کاربر از دیتابیس
   useEffect(() => {

@@ -28,7 +28,7 @@ const RecommendedCoursesPage = () => {
 
       console.log('📊 Fetching recommended courses for user:', userId);
       
-      const response = await fetch(`http://localhost:5000/api/learner-flow/${userId}/recommendations`);
+      const response = await fetch(`https://englishapp-bf4s.onrender.com/api/learner-flow/${userId}/recommendations`);
       const data = await response.json();
       
       if (data.success) {
@@ -133,7 +133,7 @@ const RecommendedCoursesPage = () => {
               <div className="h-48 bg-gradient-to-r from-blue-400 to-purple-500 relative">
                 {course.coverImage ? (
                   <img
-                    src={course.coverImage.startsWith('http') ? course.coverImage : `http://localhost:5000${course.coverImage}`}
+                    src={course.coverImage.startsWith('http') ? course.coverImage : `https://englishapp-bf4s.onrender.com${course.coverImage}`}
                     alt={course.title}
                     className="w-full h-full object-cover"
                     onError={(e) => {

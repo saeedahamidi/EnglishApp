@@ -2,7 +2,7 @@
 import React, { useState, useEffect } from 'react';
 import { useListening } from '../context/ListeningContext';
 
-const BASE_URL = 'http://localhost:5000';
+const BASE_URL = 'https://englishapp-bf4s.onrender.com';
 
 const ListeningPanel = ({ courseId: propCourseId, lessonId, lesson: propLesson, onLessonCreated }) => {
   const {

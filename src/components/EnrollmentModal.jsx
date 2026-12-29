@@ -60,7 +60,7 @@ const EnrollmentModal = ({ course, isOpen, onClose, onEnrollmentSuccess }) => {
         ...(user ? { userId: user.id } : formData)
       };
 
-      const response = await fetch(`http://localhost:5000/api/enrollment/${course._id}/enroll`, {
+      const response = await fetch(`https://englishapp-bf4s.onrender.com/api/enrollment/${course._id}/enroll`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

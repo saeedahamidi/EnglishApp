@@ -51,7 +51,7 @@ export default function AboutPage() {
 
   const fetchRealPlatformStats = async () => {
     try {
-      const coursesRes = await fetch('http://localhost:5000/api/courses');
+      const coursesRes = await fetch('https://englishapp-bf4s.onrender.com/api/courses');
       const coursesData = await coursesRes.json();
       
       setPlatformStats(prev => ({

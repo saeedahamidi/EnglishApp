@@ -54,7 +54,7 @@ const CoursePage = () => {
   const fetchCourses = async () => {
     try {
       setLoading(true);
-      const response = await fetch('http://localhost:5000/api/courses');
+      const response = await fetch('https://englishapp-bf4s.onrender.com/api/courses');
       const data = await response.json();
       
       if (data.success) {
@@ -324,7 +324,7 @@ const CoursePage = () => {
               <div className="relative h-48 overflow-hidden">
                 {course.coverImage ? (
                   <img
-                    src={`http://localhost:5000${course.coverImage}`}
+                    src={`https://englishapp-bf4s.onrender.com${course.coverImage}`}
                     alt={course.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                     onError={(e) => {
