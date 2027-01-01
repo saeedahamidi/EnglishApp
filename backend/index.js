@@ -25,7 +25,7 @@ const User = require('./models/User');
 app.use(cors({
   origin: [
     'http://localhost:3000',
-    'https://english-app-frontend.vercel.app', // we'll get this URL later
+    'https://englishapp-frontend-2rul.onrender.com', // we'll get this URL later
     /\.vercel\.app$/                          // allows any vercel preview URL
   ],
   credentials: true,
